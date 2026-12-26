@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- a small house: white side, wine wall, teal door -->
+  <path d="M6 27 30 14 58 24 34 38z" fill="#fff"/>
+  <path d="M6 27 34 38V59L6 47z" fill="#a94f6a"/>
+  <path d="M34 38 58 24V44L34 59z" fill="#fff"/>
+  <path d="M15 37.5 23 40.7V54.3L15 50.9z" fill="#bfdfdc"/>
+  <path d="M6 27 30 14 58 24 34 38zM6 27V47L34 59 58 44V24M34 38V59M15 50.9V37.5L23 40.7V54.3" fill="none" stroke="#1c1f20" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
