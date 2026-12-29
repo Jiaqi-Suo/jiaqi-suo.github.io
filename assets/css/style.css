@@ -75,6 +75,14 @@ u.me { text-decoration-thickness: 1px; text-underline-offset: .2em; color: var(-
 .three + .cite { margin-top: 1.6rem; }
 .card .go a::after { content: ""; position: absolute; inset: 0; }   /* the whole card is the link */
 
+/* ---------- the project with the award ---------- */
+.award { color: var(--wine); font-weight: bold; }
+.built { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.6rem 3.4rem; align-items: center; }
+.built img { width: 100%; }
+.built h2 { margin: 0 0 .5rem; }
+.built p { margin: 0 0 .8rem; }
+.built .go { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.8rem; }
+
 /* ---------- news ---------- */
 .news { margin: 0; }
 .news > div { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 0 1.5rem; padding: .7rem 0; border-top: 1px solid var(--line); }
@@ -234,7 +242,7 @@ u.me { text-decoration-thickness: 1px; text-underline-offset: .2em; color: var(-
   .top li a { padding: .4rem 0 .35rem; }
   main.wrap { padding-top: 1.7rem; }
   section { margin-top: 3rem; }
-  .hello, .three, .half, .project.late, .project.review, .lab { grid-template-columns: minmax(0, 1fr); }
+  .hello, .three, .half, .built, .project.late, .project.review, .lab { grid-template-columns: minmax(0, 1fr); }
   .portrait { order: -1; max-width: 13rem; }
   .bye { grid-template-columns: minmax(0, 1fr); }
   .bye img { max-width: 15rem; }
